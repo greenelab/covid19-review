@@ -55,6 +55,11 @@ fi
 # Make output directory
 mkdir -p output
 
+# Start each build with current manual references, then reuse citation
+# metadata across the Pandoc invocations within this build via
+# manubot-bibliography-cache setting
+rm -f output/pandoc-bibliography.json
+
 # Create HTML output
 # https://pandoc.org/MANUAL.html
 if [ "${BUILD_HTML}" != "false" ]; then
