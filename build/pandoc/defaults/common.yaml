@@ -12,6 +12,7 @@ wrap: preserve
 metadata:
   csl: https://raw.githubusercontent.com/citation-style-language/styles/master/american-society-for-microbiology.csl
   link-citations: true
+  manubot-bibliography-cache: output/pandoc-bibliography.json
 number-sections: true
 # a list of offsets at each heading level
 number-offset: [0,0,0,0,0,0]
